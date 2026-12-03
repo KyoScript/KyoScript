@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.gif" width="100%" alt="banner" />
+  <img src="https://cdn.discordapp.com/banners/857840089622511637/a_785ac07f1de12129e1d957aa56867dbc.webp?size=600&animated=true" width="100%" alt="banner" />
 </p>
 
 <h1 align="center">Hey, I’m Kyo</h1>
@@ -58,10 +58,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=KyoScript&background=1c1c1c&border=343434&stroke=343434&ring=ededed&fire=f0b232&currStreakNum=ededed&currStreakLabel=ededed&sideNums=ededed&sideLabels=a1a1a1&dates=7a7a7a&hide_border=true" />
-</p>
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KyoScript&show_icons=true&hide_border=true&bg_color=1c1c1c&title_color=ededed&text_color=a1a1a1&icon_color=ededed" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KyoScript&layout=compact&hide_border=true&bg_color=1c1c1c&title_color=ededed&text_color=a1a1a1" />
 </p>
 
 ---
